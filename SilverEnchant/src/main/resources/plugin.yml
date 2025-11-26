@@ -1,0 +1,20 @@
+name: SuperEnchant
+main: silverenchant.silverenchant.SilverEnchant
+version: 1.0.0
+api-version: 1.16
+commands:
+giveempower:
+description: Gives the special item (Empower Orb) required to use higher-than-vanilla enchantments.
+usage: /giveempower [player]
+permission: superench.give
+upenchant:
+description: Upgrade an enchantment on the item in hand beyond vanilla limits.
+usage: /upenchant <enchantment> <level>
+permission: superench.upenchant
+permissions:
+superench.give:
+description: Permission to give the empower item
+default: op
+superench.upenchant:
+description: Permission to use the upenchant command
+default: true

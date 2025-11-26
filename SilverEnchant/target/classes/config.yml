@@ -1,0 +1,14 @@
+# Maximum allowed level for any enchantment using this plugin
+max-level: 10
+
+
+# Base XP level cost per extra enchantment level (formula used below)
+base-cost: 5
+
+
+# Whether the Empower Orb is consumed when used (if true: one orb consumed per upenchant action)
+consume-orb: false
+
+
+# Item display name for the special item
+empower-orb-name: "Empower Orb"
